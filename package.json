@@ -1,0 +1,11 @@
+{
+  "id": "deki-camera",
+  "displayName": "Camera (abstract)",
+  "minEngine": "0.50.0",
+  "buildDefine": "DEKI_PACKAGE_CAMERA",
+  "requires": [],
+  "features": [],
+  "dependencies": {
+    "espidf": []
+  }
+}
